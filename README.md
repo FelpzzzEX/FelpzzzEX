@@ -1,5 +1,9 @@
-## Hi there 👋
+## **Olá, seja bem-vindo(a)!**
 
+![Status](https://github-readme-stats.vercel.app/api?username=FelpzzzEX&show_icons=true&theme=gotham)   
+
+### Projeto principal
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=FelpzzzEX&repo=LecOS&theme=gotham)](https://github.com/FelpzzzEX/LecOS)
 <!--
 **FelpzzzEX/FelpzzzEX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
