@@ -41,13 +41,12 @@ Framework proposto como Trabalho de Conclusão de Curso (TCC) para ensinar a con
 
 `GNU/Linux` · `Kernel 6.12` · `Bash` · `Docker` · `QEMU` · `GFDL-1.3`
 
-🔗 **[Repositório no GitHub](https://github.com/FelpzzzEX/LecOS)** · 📄 **[Detalhes no Portfólio](https://felpzzex.codeberg.page/Portfolio/projects/lecos.html)**
+[![Repositório no GitHub](https://img.shields.io/badge/Reposit%C3%B3rio_no_GitHub-16201B?style=for-the-badge&logo=github&logoColor=42C47A)](https://github.com/FelpzzzEX/LecOS)
+[![Detalhes no Portfólio](https://img.shields.io/badge/Detalhes_no_Portf%C3%B3lio-1D6F42?style=for-the-badge&logo=codeberg&logoColor=white)](https://felpzzex.codeberg.page/Portfolio/projects/lecos.html)
 
-<p align="center">
-  <a href="https://github.com/FelpzzzEX/LecOS">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=FelpzzzEX&repo=LecOS&bg_color=0F1612&title_color=42C47A&icon_color=42C47A&text_color=E6EFE9&border_color=334A3E" alt="LecOS — Repositório no GitHub" />
-  </a>
-</p>
+![Stars](https://img.shields.io/github/stars/FelpzzzEX/LecOS?style=flat-square&color=1D6F42&labelColor=16201B)
+![Último commit](https://img.shields.io/github/last-commit/FelpzzzEX/LecOS?style=flat-square&color=1D6F42&labelColor=16201B&label=%C3%BAltimo%20commit)
+![Licença](https://img.shields.io/github/license/FelpzzzEX/LecOS?style=flat-square&color=1D6F42&labelColor=16201B&label=licen%C3%A7a)
 
 ---
 
@@ -91,8 +90,8 @@ Framework proposto como Trabalho de Conclusão de Curso (TCC) para ensinar a con
 ## `04 //` Estatísticas no GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=FelpzzzEX&show_icons=true&bg_color=0F1612&title_color=42C47A&icon_color=42C47A&text_color=E6EFE9&border_color=334A3E&hide_border=false" alt="Estatísticas do GitHub de FelpzzzEX" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FelpzzzEX&layout=compact&bg_color=0F1612&title_color=42C47A&icon_color=42C47A&text_color=E6EFE9&border_color=334A3E&hide_border=false" alt="Linguagens mais usadas por FelpzzzEX" />
+  <img src="./profile/stats.svg" alt="Estatísticas do GitHub de FelpzzzEX" />
+  <img src="./profile/top-langs.svg" alt="Linguagens mais usadas por FelpzzzEX" />
 </p>
 
 ---
